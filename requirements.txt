@@ -1,0 +1,8 @@
+numpy
+ipykernel
+jupyter
+streamlit
+google-genai
+python-dotenv
+requests
+dotenv
