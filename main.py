@@ -6,5 +6,9 @@ def main():
   return response
 
 if __name__ == "__main__":
-  response = main()
-  print(response)
+  while True:
+    response = main()
+    print("response : " + response)
+    order = input('type "exit" for stop the conversation and if you want to continue press "enter": ')
+    if order == "exit":
+      break
