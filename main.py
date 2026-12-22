@@ -4,7 +4,7 @@ def main() -> str:
   prev_data = [{}]
   while True:
     question = input("Ask the question to the chatbot: ")
-    if order == "/bye":
+    if question == "/bye":
       break
     output = response(question,prev_data)
     print(output)                                                                             
