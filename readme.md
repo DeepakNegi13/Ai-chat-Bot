@@ -69,5 +69,9 @@ From the `chatBot` folder, with the virtual environment activated, run:
 ```bash
 python main.py
 ```
+```bash
+- for exit to the conversation : type "/bye" to the input
+```
+
 
 Enter a question when prompted. The chatbot prints its response in the terminal.

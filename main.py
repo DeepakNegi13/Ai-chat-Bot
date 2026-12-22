@@ -4,11 +4,10 @@ def main() -> str:
   prev_data = [{}]
   while True:
     question = input("Ask the question to the chatbot: ")
-    output = response(question,prev_data)
-    print(output) 
-    order = input('type "exit" for stop the conversation and if you want to continue press "enter": ')                                                                             
-    if order == "exit":
+    if order == "/bye":
       break
+    output = response(question,prev_data)
+    print(output)                                                                             
     pair = {
       question:output
     }
